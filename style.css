@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(90deg, #ff4da6, #ffb3d9);
+  color: white;
+  padding: 20px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #fffacd;
+  transform: scale(1.1);
+}
+
+section {
+  padding: 50px 20px;
+  border-radius: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 900px;
+  background-color: #ffe6f0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+canvas {
+  border: 3px dashed #ff4da6;
+  border-radius: 20px;
+  background-color: #fff5f8;
+  margin-top: 20px;
+  width: 100%;
+  max-width: 900px;
+  height: 400px;
+}
+
+.tools {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+button {
+  background-color: #ff4da6;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff66b2;
+  transform: translateY(-3px) scale(1.05);
+}
+
+.tips {
+  font-style: italic;
+  color: #ff4da6;
+  margin-top: 15px;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  font-size: 1rem;
+}
+
+.artist-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: url('images/artist-background.png') no-repeat center center;
+  background-size: cover;
+  opacity: 0.15;
+}
+
+.child-art {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 15px;
+  margin: 15px auto;
+  display: block;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 768px) {
+  canvas { width: 95%; height: 300px; }
+  .tools { flex-direction: column; gap: 10px; }
+  nav a { display: block; margin: 5px 0; }
+}
